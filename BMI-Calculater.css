@@ -1,0 +1,45 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0ff;
+}
+.first{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:500px;
+    width: 1000px;
+    border-radius: 25px;
+    background-color: white;
+}
+.second{
+    height: 450px;
+    width: 900px;
+    border-radius: 25px;
+    background-color: mediumspringgreen;
+}
+.marg{
+    margin-left: 20px;
+    margin-top: 20px;
+}
+input {
+    width: 400px;
+    height: 30px;
+}
+button{
+    height: 30px;
+    width: 400px;
+    border: 2px solid black;
+}
+#reset{
+    background-color: darkgray;
+}
+#btn{
+     background-color:orange;
+}
